@@ -99,6 +99,24 @@
   padding-bottom: 0;
 }
 
+/* Employer group header (groups project entries beneath it) */
+.cv-employer {
+  margin: 8px 0 16px;
+  padding: 8px 0 8px 14px;
+  border-left: 3px solid #1e3a5f;
+}
+
+.cv-employer .cv-entry-header h3 {
+  font-size: 1.2rem;
+  color: #1e3a5f;
+}
+
+.cv-employer .client {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
 .cv-entry-header {
   display: flex;
   justify-content: space-between;
