@@ -4,6 +4,7 @@
 <head>
     <title>{{ page.title }}</title>
     <meta charset="utf-8">
+    {% if page.noindex %}<meta name="robots" content="noindex,nofollow">{% endif %}
     <meta content="width=device-width, initial-scale=1" name="viewport">
     <meta name="description" content="Nazar Havronskyi — Java & AI Software Engineer. Resume and portfolio.">
     <meta property="og:title" content="{{ page.title }}">

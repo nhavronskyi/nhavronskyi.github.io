@@ -32,3 +32,7 @@ Each page uses Jekyll front matter to select the `default` layout and set its ti
 - **Years of experience** on the home page is calculated dynamically in JS from a hardcoded start date of March 2024.
 - **Email copy button** on the home page switches icons (copy → checkmark → copy) via `copyTextFromElement()`.
 - Bootstrap grid handles responsive layout; a media query in `resume.css` handles ≤600px screens.
+
+## CV variants
+
+Job-specific CVs live at `/<slug>/index.html` (e.g. `/mono`, `/solidgate`). They are copies of `pages/CV/index.html` with a "Tailored for ..." banner on top (`assets/css/cv-variant.css`, hidden on print), `noindex: true` front matter (layout emits `robots noindex`), and are not linked from anywhere. Create one with the `/new-cv <slug> <job URL or text>` skill (`.claude/skills/new-cv/SKILL.md`). The main CV stays at `/pages/CV/`.

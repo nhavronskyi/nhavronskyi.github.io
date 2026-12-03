@@ -1,0 +1,18 @@
+.cv-variant-banner {
+  max-width: 900px;
+  margin: 1rem auto 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.cv-variant-banner a {
+  word-break: break-all;
+}
+
+@media print {
+  .cv-variant-banner {
+    display: none !important;
+  }
+}
